@@ -27,3 +27,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Build & Sub-repos ###
+target/
+PGP.osci/
+VCET-UniCore/
